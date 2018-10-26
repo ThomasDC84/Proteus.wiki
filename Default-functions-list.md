@@ -33,6 +33,14 @@ It is similar to the php `function str_replace`, it takes three parameters:
 2. replacements: the contents that will replace the tag;
 3. template: the template containing the tags, it can be either a string or a file;
 
+## parse_array2template
+Similar to parse_template, the difference is that it accept only two parameters.
+1. An associative array, every key will be replaced with the corresponding value
+2. A file or a string containing text/html contents.
+
+## escapeString
+It takes a string as parameter and returns an escaped version of it. It can be used to filter queries or any input string.
+
 ## report
 
 This function creates report that you can read and manage through the module "Report Viewer", you can put text or html contents inside a report, as you wish.
