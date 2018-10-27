@@ -47,7 +47,7 @@ This function creates report that you can read and manage through the module "Re
 
 ### how to use
 Use the following code
-`PROTEUS\reporter::getReport('reportID')->addContents(0, 'your message');`
+`PROTEUS\reporter::getReport('reportID')->addContents('your message', 0);`
 where
 * reportID - is an unique identifier for the report, if you call the function two times with the same report ID the contents will be concatenated generating a single report called reportID. If you reexecute the code containing this function, it will result in an overwrite of the report. If you want to avoid this, is it possible to add a date with the php date function, like `'reportID_' . date(DATE_ATOM)`
 * 0 - is the error level that you gave to the message
