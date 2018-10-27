@@ -1,4 +1,4 @@
-# Class urlParser of Proteus
+# Class urlParser
 This class will analyze the URL called to run Proteus, it is able to return a specific part of it (breadcrumbs) including GET and POST parameters, those will be returned after being escaped with the `escapeString()` function.
 
 ## Methods
