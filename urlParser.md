@@ -11,4 +11,4 @@ It is called by the core at the very beginning of the code, it load the current 
 This method has an optional parameter called index, if it is not given the method will return the url path stripped of any GET parameter. Instead, if an index is given, it returns the breadcrumb according to it (starting from 0);
 
 ### getUrlParameter($parameterName)
-This method needs a string parameter, it will return a GET or POST parameter with the given name filtered with the `escapeString()` function.
+This method needs a string parameter, it will return a GET or POST parameter with the given name filtered with the `escapeString()` function or **false** if the parameter is not set/exists.
