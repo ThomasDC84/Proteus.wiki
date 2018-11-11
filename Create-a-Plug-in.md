@@ -3,22 +3,25 @@ To create a plug-in for Proteus you must implement the [SplObserver interface of
 
 ## Implementing the interface
 There is only one method that you need to implement, it is called `update` and it has one parameter, the Plug-in manager. Inside this method you will have to call the `$pluginManager->getHook()` method and compare it to the hook where your code will work. The following snippet is a good starting point to write your plug-in:
-    class myPlugin implements \SplObserver { //rename myPlugin to your choice
+
+    class myPlugin implements \SplObserver { //rename myPlugin as you wish
         public function update(\SplSubject $pluginManager) {
-	    switch($pluginManager->getHook()) {
-		case FIRST_HOOK: /* Condition Here*/; {
+            switch($pluginManager->getHook()) {
+                case FIRST_HOOK: /* Condition Here*/; {
                     //Your Code Here
                 } break;
-	        case FEATURES_LOADED_HOOK: /* Condition Here*/; {
+                case FEATURES_LOADED_HOOK: /* Condition Here*/; {
                     //Your Code Here
                 } break;
-		case CONTENTS_HOOK: /* Condition Here*/; {
+                case CONTENTS_HOOK: /* Condition Here*/; {
                     //Your Code Here
                 } break;
-		case FIRST_HOOK: /* Condition Here*/; {
+                case LAST_HOOK: /* Condition Here*/; {
                     //Your Code Here
                 } break;
-		default: ;
-	    }
+                default: ;
+            }
         }
     }
+
+To know where is the exact location to put your code consult the [Plug-in Manager Page](https://github.com/ThomasDC84/Proteus/wiki/Plug-in-Manager#hooks)
