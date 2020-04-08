@@ -12,3 +12,7 @@ This method has an optional parameter called index, if it is not given the metho
 
 ### getUrlParameter($parameterName)
 This method needs a string parameter, it will return a GET or POST parameter with the given name filtered with the `escapeString()` function or **false** if the parameter is not set/exists.
+## Example
+Here is an example of how to use this class in your code:
+$action = urlParser::getUrlParameter('action');
+
